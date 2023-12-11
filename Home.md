@@ -1,4 +1,4 @@
-# Welcome to the My-CSharp-Algorithm-Studies wiki!
+ Welcome to the My-CSharp-Algorithm-Studies wiki!
 
  EN
 * The purpose of creating the project is to help C Sharp users find examples. <br>
