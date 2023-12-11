@@ -1,11 +1,11 @@
 # Welcome to the My-CSharp-Algorithm-Studies wiki!
 
-### EN
+ EN
 * The purpose of creating the project is to help C Sharp users find examples. <br>
 * The examples in the project are arranged from simple to difficult.
 * You can see other details about the project by visiting the necessary categories from the right-hand menu.
 
-### TR
+ TR
 * Projenin oluşturulma amacı C Sharp kullanıcılarına örnek bulma açısından yardımcı olmaktır. <br>
 * Projedeki örnekler basitten zora doğru ayarlanmıştır.
 * Projeye dair diğer ayrıntılar sağ kullanım menüsünden gerekli kategorileri ziyaret ederek görebilirsiniz.
