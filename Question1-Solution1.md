@@ -39,6 +39,33 @@ Console.WriteLine(total);
 ![Screenshot_91](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/0ea05d30-f4bb-47cd-b7c9-0358f85fa6c2)
 
 
+# Question1 Solution3
+TR
+* 1.Soruda bizden istenilen görev iki sayının toplamını veren projeyi yapmak.<br>
+* Birinci sorunun üçüncü çözümünde kullanıcıdan önce birinci sayıyı girmesini sonra da ikinci sayıyı girmesini istedik. Sonra da bu iki sayıyı toplayıp ekrana yazdırdık.<br>
+* Bu üçüncü çözümün getirdiği esneklik şudur: Kullanıcı bu çözüm sayesinde kafasına göre random bir şekilde rakamları kendisi belirleyebilir.
+
+
+EN
+* The task requested from us in question 1 is to make a project that gives the sum of two numbers.<br>
+* In the third solution to the first problem, we asked the user to enter the first number and then the second number. Then we added these two numbers and printed them on the screen.<br>
+* The flexibility brought by this third solution is this: Thanks to this solution, the user can determine the numbers randomly according to his/her mind.
+
+Console.WriteLine("Please enter the first number.");<br>
+int number1 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Please enter the second number.");<br>
+int number2  = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine(number1 + number2);
+
+
+
+![Screenshot_92](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/dd51e530-5747-4d5e-936f-17c47d70f47c)
+
+
+
+
 
 
 
