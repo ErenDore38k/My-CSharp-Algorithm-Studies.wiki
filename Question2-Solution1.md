@@ -85,7 +85,7 @@ TR
 
 
 EN
-*In the second question, the task requested from us is to find the sum of the squares of the two numbers entered by the user.<br>
+* In the second question, the task requested from us is to find the sum of the squares of the two numbers entered by the user.<br>
 * In the fourth solution, we will do it using the code block below. The user enters two numbers. First the squares of the first and then the second number are found. Finally, we find the sum of squares with math.pow and print it on the screen.
 
 ```
