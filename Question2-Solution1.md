@@ -12,16 +12,14 @@ EN
 
 
 
-
-Console.WriteLine("Please enter the first number.");<br>
-int number1 = Convert.ToInt32(Console.ReadLine());<br>
+``` Console.WriteLine("Please enter the first number.");
+int number1 = Convert.ToInt32(Console.ReadLine());
 number1 = number1 * number1;
 
-Console.WriteLine("Please enter the second number.");<br>
-int number2 = Convert.ToInt32(Console.ReadLine());<br>
+Console.WriteLine("Please enter the second number.");
+int number2 = Convert.ToInt32(Console.ReadLine());
 number2 = number2 * number2;
-
-Console.WriteLine(number1 + number2);
+```
 
 
 
@@ -38,18 +36,18 @@ TR
 EN
 * In the second question, the task requested from us is to find the sum of the squares of the two numbers entered by the user.<br>
 * As the second solution, we will do it using the code block below. In this solution, the user will first enter the first and then the second number, then we will use the Math.pow method to find the sum of the squares of the numbers and print them on the screen.
-
-Console.WriteLine("Please enter the first number.");<br>
+```
+Console.WriteLine("Please enter the first number.");
 int number1 = Convert.ToInt32(Console.ReadLine());
 
-Console.WriteLine("Please enter the second number.");<br>
+Console.WriteLine("Please enter the second number.");
 int number2  = Convert.ToInt32(Console.ReadLine());
 
-//Math.Pow(2,3): 2'nin 3. kuvvetini almak anlamına gelir.<br>
+//Math.Pow(2,3): 2'nin 3. kuvvetini almak anlamına gelir.
 
-double conclusion = Math.Pow(number1, 2) + Math.Pow(number2, 2);<br>
+double conclusion = Math.Pow(number1, 2) + Math.Pow(number2, 2);
 Console.WriteLine(conclusion);
-
+```
 
 
 
