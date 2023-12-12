@@ -144,9 +144,38 @@ Console.Write(Math.Pow(((10 * (10 + 1)) / 2), 2));
 ![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f127510c-7e6f-4c5a-9ff9-ed7fcffc710e)
 
 
+###### Question3 Solution7
+TR
+* Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
+* Yedinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu C# kod bloğu, 1'den 10'a kadar olan sayıların küplerini toplar ve her adımda bir dize oluşturarak işlemleri takip eder ve en sonunda toplamı ekrana yazdırırız.
+
+EN
+* The task requested from us in Question 3 is to make a project that finds the sum of the cubes of the numbers from 1 to 10.<br>
+* In the seventh solution we will do it using the code block below. This C# code block adds the cubes of numbers from 1 to 10 and we follow the operations by creating a string at each step and finally print the sum to the screen.
 
 
 
+```
+int i = 1;
+double totalresult = 0;
+string result = " ";
+
+while (i<=10)
+{
+    totalresult += Math.Pow(i, 3);
+
+    if (i != 10)
+        result += $"{i}³ +";
+    else
+        result += $"{i}³ = {totalresult}";
+
+    i++;
+}
+Console.WriteLine(totalresult);
+
+```
+
+![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f127510c-7e6f-4c5a-9ff9-ed7fcffc710e)
 
 
 
