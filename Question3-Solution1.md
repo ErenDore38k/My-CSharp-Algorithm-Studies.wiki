@@ -99,6 +99,34 @@ while (i <= 10)
 ![Screenshot_99](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/e2e82bbb-c6b9-4814-a620-922c6bcb3f40)
 
 
+#### Question3 Solution5
+TR
+* Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
+* Beşinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde küp alma işlemini sayıyı kendisiyle 3 kez çarparak elde edeceğiz ve ekrana çıktı olarak vereceğiz.
+
+
+EN
+* The task requested from us in Question 3 is to make a project that finds the sum of the cubes of the numbers from 1 to 10.<br>
+* In the fifth solution we will do it using the code block below. In this solution, we will obtain the cube by multiplying the number by itself 3 times and output it to the screen.
+
+
+```
+
+int total = 0;
+for (int i = 1; i <= 10; i++)
+{
+
+    int a = i * i * i;
+    total += a;
+}
+Console.WriteLine(total);
+
+```
+
+![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f127510c-7e6f-4c5a-9ff9-ed7fcffc710e)
+
+
+
 
 
 
