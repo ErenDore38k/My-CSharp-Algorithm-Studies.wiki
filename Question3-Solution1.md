@@ -76,6 +76,28 @@ Console.WriteLine(totalresult);
 
 
 
+### Question3 Solution4
+TR
+* Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
+* Dördüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde Ternary Operatorünü kullanarak yapacağız. While döngüsünüde kullanarak. 
+
+EN
+* The task requested from us in Question 3 is to make a project that finds the sum of the cubes of the numbers from 1 to 10.<br>
+* In the fourth solution we will do it using the code block below. In this solution, we will do it using the Ternary Operator. By using while loop.
+
+```        
+int i = 1;
+double conclusion = 0;
+
+while (i <= 10)
+{
+    conclusion += Math.Pow(i, 3);
+    Console.Write(i == 10 ? $"{i}³ = {conclusion}" : $"{i}³ + ");
+    i++;
+}
+```
+![Screenshot_99](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/e2e82bbb-c6b9-4814-a620-922c6bcb3f40)
+
 
 
 
