@@ -21,3 +21,39 @@ Console.WriteLine($"age : {age}| {age + 1} Number of days remaining to your age 
 
 
 ![Screenshot_100](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/0e5c53d6-9636-4781-b5ef-e5b6f8541352)
+
+
+# Question4 Solution2 
+TR
+* Soru 4 te bizden istenilen görev doğum tarihi girilen kişinin yaşını hesaplayan projeyi yapmak.<br>
+* İkinci çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Bu C# kod bloğu, kullanıcıdan doğum tarihini alarak günümüze kadar olan yaşını hesaplar. Bu hesaplama, doğum tarihi ile bugünkü tarih arasındaki yılları kullanır.
+
+
+EN
+* The task requested from us in Question 4 is to make a project that calculates the age of the person whose date of birth is entered.<br>
+* In the second solution, we will do it using the code block below. This C# code block calculates the user's age to date by taking the date of birth from the user. This calculation uses the years between your birth date and today's date.
+
+```
+
+Console.WriteLine("Please enter your date of birth.");
+DateTime dateofbirth =  DateTime.Parse(Console.ReadLine());
+DateTime today = DateTime.Now;
+
+int age = today.Year - dateofbirth.Year;
+
+if (dateofbirth > today.AddYears(-age))
+    age--;
+Console.WriteLine(age);
+```
+
+
+
+
+![Screenshot_101](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/70212867-018d-4562-b572-53814fc3874e)
+
+
+
+
+
+
+
