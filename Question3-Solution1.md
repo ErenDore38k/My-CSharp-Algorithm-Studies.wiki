@@ -20,3 +20,46 @@ Console.WriteLine(totalresult);
 
 
 ![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/135f723a-39e0-432b-8234-f9feec3284b0)
+
+# Question3 Solution2
+TR
+* Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
+* İkinci çözüm olarak aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde while döngüsünü kullanarak küpleri toplamını bulacağız ve en sonunda da ekrana yazdıracağız.
+
+EN
+* The task requested from us in Question 3 is to make a project that finds the sum of the cubes of the numbers from 1 to 10.<br>
+* As the second solution, we will do it using the code block below. In this solution, we will find the sum of the cubes using the while loop and finally print it on the screen.
+
+
+```
+double totalresult = 0;
+int i = 1;
+while (i<=10)
+{
+    totalresult += Math.Pow(i, 3);
+    i++;
+}
+Console.WriteLine(totalresult);
+```
+
+![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f127510c-7e6f-4c5a-9ff9-ed7fcffc710e)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
