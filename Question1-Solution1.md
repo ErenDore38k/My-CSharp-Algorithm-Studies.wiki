@@ -75,23 +75,24 @@ EN
 * In this fourth solution, we looped the code block infinitely and used try-catch blocks to check whether the user entered correctly and finally printed the total on the screen.
 
 
-while (true)
-{
-    try
-    {
-        Console.WriteLine("Enter the first number.");
-        int number1 = Convert.ToInt32(Console.ReadLine());
-        Console.WriteLine("Enter the second number.");
-        int number2 = Convert.ToInt32(Console.ReadLine());
-        Console.WriteLine(number1 + number2);
-        break;
-    }
-    catch
-    {
-        Console.WriteLine("Please enter an appropriate value.\r\n");
-    }
-}
-Console.WriteLine("while over");
+while (true)<br>
+{<br>
+    try<br>
+    {<br>
+        Console.WriteLine("Enter the first number.");<br>
+        int number1 = Convert.ToInt32(Console.ReadLine());<br>
+        Console.WriteLine("Enter the second number.");<br>
+        int number2 = Convert.ToInt32(Console.ReadLine());<br>
+        Console.WriteLine(number1 + number2);<br>
+        break;<br>
+    }<br>
+    catch<br>
+    {<br>
+        Console.WriteLine("Please enter an appropriate value.\r\n");<br>
+    }<br>
+
+}<br>
+Console.WriteLine("while over");<br>
 
 
 
