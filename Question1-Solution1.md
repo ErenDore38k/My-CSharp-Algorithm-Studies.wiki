@@ -64,7 +64,38 @@ Console.WriteLine(number1 + number2);
 ![Screenshot_92](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/dd51e530-5747-4d5e-936f-17c47d70f47c)
 
 
+### Question1 Solution4
+TR
+* 1.Soruda bizden istenilen görev iki sayının toplamını veren projeyi yapmak.<br>
+* Bu dördüncü çözümde kod bloğunu sonsuz döngü yaptık ve try -catch blokları ile kullanıcının doğru bir giriş yapıp yapmadığını kontrol ederek en son yine toplamı ekrana yazdırdık.
 
+
+EN
+* The task requested from us in question 1 is to make a project that gives the sum of two numbers.<br>
+* In this fourth solution, we looped the code block infinitely and used try-catch blocks to check whether the user entered correctly and finally printed the total on the screen.
+
+
+while (true)
+{
+    try
+    {
+        Console.WriteLine("Enter the first number.");
+        int number1 = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("Enter the second number.");
+        int number2 = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine(number1 + number2);
+        break;
+    }
+    catch
+    {
+        Console.WriteLine("Please enter an appropriate value.\r\n");
+    }
+}
+Console.WriteLine("while over");
+
+
+
+![Screenshot_93](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/13a3fa46-3b13-4aaf-9ea9-0a45b150188c)
 
 
 
