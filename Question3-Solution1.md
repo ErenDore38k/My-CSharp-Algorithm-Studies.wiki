@@ -127,6 +127,24 @@ Console.WriteLine(total);
 
 
 
+##### Question3 Solution6
+TR
+* Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
+* Altıncı çözümde aşağıdaki kod bloğunu kullanarak yapacağız.Bu kod, 1'den 10'a kadar olan sayıları toplar, toplamın karesini alır ve sonucu ekrana yazdırır. Bu tip bir hesaplama genellikle matematikteki Gauss'un toplam formülü ile ilgili bir örneği temsil eder. ((n * (n + 1)) / 2)^2 formülü, 1'den n'e kadar olan sayıların toplamının karesini ifade eder.
+
+
+EN
+* The task requested from us in Question 3 is to make a project that finds the sum of the cubes of the numbers from 1 to 10.<br>
+* In the sixth solution, we will use the code block below. This code adds the numbers from 1 to 10, squares the sum and prints the result to the screen. This type of calculation often represents an example of Gauss's sum formula in mathematics. The formula ((n * (n + 1)) / 2)^2 represents the square of the sum of the numbers from 1 to n.
+
+```
+Console.Write(Math.Pow(((10 * (10 + 1)) / 2), 2));
+```
+
+![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f127510c-7e6f-4c5a-9ff9-ed7fcffc710e)
+
+
+
 
 
 
