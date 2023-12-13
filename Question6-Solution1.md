@@ -155,5 +155,49 @@ Console.WriteLine($"{number1}x{number2} = {conclusion}");
 
 
 
+#### Question6 solution5 
+TR
+* Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
+* Bu C# kod bloğu, kullanıcıdan iki sayı girmesini bekler, ardından girilen iki sayı arasındaki toplamı özyinelemeli (recursive) bir fonksiyon kullanarak hesaplar ve sonucu ekrana yazdırır.
+* Eğer ki bir fonksiyon kendi içerisinde kendini çağırıyorsa ona recursive fonksiyon denir. 
+* Recursive fonksiyonlar döngüsel işlemler yapmamızı sağlayan manevralar oluştururlar.
+
+
+
+
+
+EN 
+* The task requested from us in Question 6 is to make a project that finds multiplication of positive numbers using addition.<br>
+* This C# code block expects the user to enter two numbers, then calculates the sum between the two entered numbers using a recursive function and prints the result to the screen.
+* If a function calls itself within itself, it is called a recursive function.
+* Recursive functions create maneuvers that allow us to perform cyclic operations.
+
+```
+Console.WriteLine("Please enter the first number");
+int number1 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Please enter the second number");
+int number2  = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine(Gather(number1, number2));
+static int Gather(int number1,int number2)
+{
+    if (number2 > 1)
+        return number1 + Gather(number1, --number2);
+    return number1;
+}
+```
+
+
+
+![Screenshot_113](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f8c9b8a3-5e9e-4be5-9602-ce43d50f203a)
+
+
+
+
+
+
+
+
 
 
