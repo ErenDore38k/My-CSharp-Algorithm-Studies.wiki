@@ -98,6 +98,39 @@ Console.WriteLine("factorial = " + factorial);
 
 
 
+### Question5 Solution4 
+TR
+* Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
+* Dördüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde kullanıcı bir sayı girecek ve biz faktöriyel hesaplama kuralında olduğu gibi ekrana sayının değeri neyse o kadar çarptırp sonucu öyle yazdıracağız. Örnek 3! = 3.2.1 = 6 şeklinde olacak. 
+
+
+EN
+* The task requested from us in Question 5 is to create a project that calculates the factorial of the entered number.<br>
+* In the fourth solution we will do it using the code block below. In this solution, the user will enter a number and, as in the factorial calculation rule, we will multiply the value of the number on the screen and print the result. Example 3! = 3.2.1 = 6
+
+
+```
+Console.WriteLine("Enter a number");
+int number = Convert.ToInt32(Console.ReadLine());
+
+int conclusion = 1;
+string _conclusion = ""; 
+while (number>0)
+{
+   conclusion *= number;
+    if (number != 1)
+        _conclusion += $"{number} x ";
+    else
+        _conclusion += $"{number} = {conclusion}" ;
+    number--;
+}
+Console.WriteLine(_conclusion);
+```
+
+
+![Screenshot_106](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/1b6ff2f4-2725-41d5-8a5e-7add2b693c16)
+
+
 
 
 
