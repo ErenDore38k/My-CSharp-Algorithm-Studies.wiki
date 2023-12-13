@@ -1,0 +1,39 @@
+
+TR
+* Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
+* Birinci çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı iki pozitif sayı girecek. Çarpma işlemi için for döngüsünü kullanacağız. asaResultOfImpact adlı değişken başlangıçta 0 olarak atanır.
+for döngüsü, number1 kez döner ve her adımda asaResultOfImpact değişkenine number2 eklenir.<br>
+Bu işlem, aslında number1 sayısının number2 ile çarpılması işlemine eşdeğerdir. En sonda ise sonucu ekrana yazdıracağız. 
+* 3.3 = 9 
+* 3+3+3 = 9 
+
+EN
+* The task requested from us in Question 6 is to make a project that finds multiplication of positive numbers using addition.<br>
+* In the first solution, we will do it using the code block below. The user will enter two positive numbers. We will use the for loop for multiplication. The variable named asaResultOfImpact is initially set to 0.
+The for loop returns number1 times and number2 is added to the asaResultOfImpact variable at each step.<br>
+This process is actually equivalent to multiplying number1 by number2. Finally, we will print the result to the screen.
+
+
+```
+Console.WriteLine("Please enter a positive number.");
+int number1 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Please enter a positive number.");
+int number2  = Convert.ToInt32(Console.ReadLine());
+
+int asaresultofimpact = 0;
+
+for (int i = 0; i < number1; i++)
+{
+    asaresultofimpact += number2;
+}
+
+Console.WriteLine($"{number1}x{number2} = {asaresultofimpact}");
+```
+
+
+
+![Screenshot_108](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/9162c60d-1716-492c-88b5-8969a61d53ed)
+
+
+
