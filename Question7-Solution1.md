@@ -91,6 +91,61 @@ Console.WriteLine($"{_number1} / {number2} = {counclusion} | remainder = {remain
 
 
 
+## Question7 Solution3
+TR
+* Soru 7 de bizden istenilen görev pozitif sayılarda bölme işlemini çıkarma kullanarak yapan projeyi yazmak.<br>
+* Üçüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı iki tane pozitif sayı girecek. Sonra do while döngüsü ile birlikte sonucu ekrana yazdıracak. Bölme işleminde var olan kalanıda yazdıracağız ekrana .
+
+
+
+
+
+
+EN
+* The task requested from us in Question 7 is to write a project that performs division of positive numbers using subtraction.<br>
+* In the third solution we will do it using the code block below. The user will enter two positive numbers. Then it will print the result to the screen with the do while loop. We will print the remainder of the division to the screen.
+
+
+
+```
+
+Console.WriteLine("Please enter the divisor number.");
+int number1 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Please enter the partition value.");
+int number2 = Convert.ToInt32(Console.ReadLine());
+
+int _number1 = number1;
+int counclusion = 0, remainder = 0;
+
+do
+{
+    number1 -= number2;
+    counclusion++;
+    if (number1 < number2)
+    {
+        remainder = number1;
+        break;
+
+    }
+} while (true);
+
+Console.WriteLine($"{_number1} / {number2} = {counclusion} | remainder = {remainder}");
+
+```
+
+
+
+![Screenshot_116](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/d0c24a81-b933-4c6f-b740-5dc0698e4e60)
+
+
+
+
+
+
+
+
+
 
 
 
