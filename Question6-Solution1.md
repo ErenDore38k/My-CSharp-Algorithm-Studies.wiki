@@ -73,6 +73,44 @@ Console.WriteLine($"{number1} * {number2}  = {asaresultofimpact}");
 ![Screenshot_109](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/49271551-ebee-4264-9973-ce338ca78af3)
 
 
+## Question6 Solution3 
+TR
+* Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
+* Üçüncü çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı ilk olarak 2 tane pozitif sayı girecek.Sonra while döngüsü yardımıyla işlemi gerçekleştirip ekrana yazdıracağız.
+
+
+
+EN
+* The task requested from us in Question 6 is to make a project that finds multiplication of positive numbers using addition.<br>
+* In the third solution, we will do it using the code block below. First, the user will enter 2 positive numbers. Then, we will perform the operation with the help of a while loop and print it on the screen.
+
+
+```
+
+Console.WriteLine("Please enter the first number.");
+int number1 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Please enter the second number.");
+int number2 = Convert.ToInt32(Console.ReadLine());
+
+int counter = number2;
+int conclusion = 0;
+
+while (counter>0)
+{
+
+    conclusion += number1;
+    counter--;
+}
+
+Console.WriteLine($"{number1}x{number2} = {conclusion}");
+
+```
+
+
+
+
+![Screenshot_110](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/4486ee38-ed61-4335-a156-ffc79acac221)
 
 
 
