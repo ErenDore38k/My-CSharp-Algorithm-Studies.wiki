@@ -31,3 +31,77 @@ Console.ReadLine();
 
 
 
+# Question5 Solution2
+TR
+* Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
+* İkinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız.  Bu çözümde kullanıcıdan bir sayı girmesini isteyeceğiz. Girilen sayıyı while döngüsü ile birlikte kullanarak sonucu ekrana yazdıracağız.
+
+
+EN
+* The task requested from us in Question 5 is to create a project that calculates the factorial of the entered number.<br>
+* In the second solution, we will do it using the code block below. In this solution, we will ask the user to enter a number. We will print the result to the screen by using the entered number with the while loop.
+
+
+```
+
+Console.Write("Enter a number");
+int number = Convert.ToInt32(Console.ReadLine());
+
+int factorial = 1;
+
+while (number > 1)
+{
+    factorial *= number;
+    number--;
+}
+
+Console.WriteLine("factorial = " + factorial);
+```
+
+
+
+![Screenshot_104](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/769e700b-494c-453f-9ab9-bc886c5d6827)
+
+
+## Question5 Solution3 
+TR
+* Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
+* Üçüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde kullanıcıdan bir sayı girmesini isteyeceğiz. Sonra do while döngüsü yardımıyla sonucu ekrana yazdıracağız. 
+
+EN
+* The task requested from us in Question 5 is to create a project that calculates the factorial of the entered number. <br>
+* In the third solution we will do it using the code block below. In this solution, we will ask the user to enter a number. Then we will print the result to the screen with the help of the do while loop.
+
+
+```
+Console.Write("Enter a number");
+int number = Convert.ToInt32(Console.ReadLine());
+
+int factorial = 1;
+
+do
+{
+
+    factorial *= number;
+    number--;
+    if (number == 0)
+        break;
+}while (true);
+Console.WriteLine("factorial = " + factorial);
+
+```
+
+
+
+![Screenshot_105](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/62981e30-ad8d-49e3-bade-267cd260340a)
+
+
+
+
+
+
+
+
+
+
+
