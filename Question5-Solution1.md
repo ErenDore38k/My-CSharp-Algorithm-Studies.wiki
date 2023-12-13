@@ -131,7 +131,32 @@ Console.WriteLine(_conclusion);
 ![Screenshot_106](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/1b6ff2f4-2725-41d5-8a5e-7add2b693c16)
 
 
+#### Question5 Solution5 
+TR
+* Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
+* Beşinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu kod, kullanıcının girdiği sayının faktöriyelini özyinelemeli bir fonksiyon kullanarak hesaplar ve sonucu ekrana yazdırır.
 
+EN
+* The task requested from us in Question 5 is to create a project that calculates the factorial of the entered number.<br>
+* In the fifth solution we will do it using the code block below. This code calculates the factorial of the number entered by the user using a recursive function and prints the result to the screen.
+
+
+
+```
+Console.WriteLine("Please enter a number");
+int number = int.Parse(Console.ReadLine());
+Console.WriteLine(factorial(number));
+static int factorial (int number)
+{
+    if (number > 1)
+        return number * factorial(--number);
+    return number;
+}
+```
+
+
+
+![Screenshot_107](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/b4a66629-d6f8-49b4-9bc5-a55bde4286a4)
 
 
 
