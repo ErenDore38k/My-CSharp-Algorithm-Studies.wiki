@@ -37,3 +37,48 @@ Console.WriteLine($"{number1}x{number2} = {asaresultofimpact}");
 
 
 
+
+# Question6 Solution2
+TR
+* Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
+* İkinci çözümde ise aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı 2 pozitif sayı girecek. asaResultOfImpact adlı değişkene, number1 * number2 ifadesi ile çarpma işlemi sonucu atanır.
+Aynı değeri içeren additionResult adlı bir ikinci değişken oluşturulur.Çarpma işleminin sonucu olan asaResultOfImpact değeri ekrana yazdırılır.
+İkinci çözümde ise aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı 2 pozitif sayı girecek. asaResultOfImpact adlı değişkene, number1 * number2 ifadesi ile çarpma işlemi sonucu atanır.
+
+
+
+EN
+* The task requested from us in Question 6 is to make a project that finds multiplication of positive numbers using addition.<br>
+* In the second solution, we will do it using the code block below. The user will enter 2 positive numbers. The variable named asaResultOfImpact is assigned as a result of multiplication with the expression number1 * number2.
+A second variable called additionResult containing the same value is created. The asaResultOfImpact value, which is the result of the multiplication operation, is printed on the screen.
+
+
+```
+
+Console.WriteLine("Please enter a positive number.");
+int number1 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Please enter a positive number.");
+int number2 = Convert.ToInt32(Console.ReadLine());
+
+int asaresultofimpact =  number1*number2;
+int additionresult = asaresultofimpact ;
+
+Console.WriteLine($"{number1} * {number2}  = {asaresultofimpact}");
+```
+
+
+ 
+
+![Screenshot_109](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/49271551-ebee-4264-9973-ce338ca78af3)
+
+
+
+
+
+
+
+
+
+
+
