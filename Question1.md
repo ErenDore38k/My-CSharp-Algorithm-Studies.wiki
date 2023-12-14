@@ -64,7 +64,7 @@ Console.WriteLine(number1 + number2);
 ![Screenshot_92](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/dd51e530-5747-4d5e-936f-17c47d70f47c)
 
 
-### Question1 Solution4
+# Solution4
 TR
 * 1.Soruda bizden istenilen görev iki sayının toplamını veren projeyi yapmak.<br>
 * Bu dördüncü çözümde kod bloğunu sonsuz döngü yaptık ve try -catch blokları ile kullanıcının doğru bir giriş yapıp yapmadığını kontrol ederek en son yine toplamı ekrana yazdırdık.
