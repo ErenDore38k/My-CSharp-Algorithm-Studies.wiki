@@ -20,7 +20,7 @@ Console.WriteLine(number1 + number2);
 
 
 
-# Question1 Solution2
+# Solution2
 TR
 * 1.Soruda bizden istenilen görev iki sayının toplamını veren projeyi yapmak.<br>
 * Birinci sorunun ikinci çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde ilk olarak değişkenleri tanımladık sonra değer ataması yaptık sonra toplama işlemini yapıp ekrana yazdırdık.
@@ -39,7 +39,7 @@ Console.WriteLine(total);
 ![Screenshot_91](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/0ea05d30-f4bb-47cd-b7c9-0358f85fa6c2)
 
 
-## Question1 Solution3
+# Solution3
 TR
 * 1.Soruda bizden istenilen görev iki sayının toplamını veren projeyi yapmak.<br>
 * Birinci sorunun üçüncü çözümünde kullanıcıdan önce birinci sayıyı girmesini sonra da ikinci sayıyı girmesini istedik. Sonra da bu iki sayıyı toplayıp ekrana yazdırdık.<br>
