@@ -1,3 +1,4 @@
+# Solution1
 
 TR
 * Soru 9 da bizden istenilen görev girilen 3 basamaklı bir sayının küpleri toplamı sayının kendisine eşit olup olmadığını bulan projeyi yapmak. <br>
