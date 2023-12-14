@@ -2,11 +2,13 @@
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * Birinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif sayı girişi yapacak. for döngüsü yardımıyla sayının kaç basamaklı olduğunu hesaplayacağız ve sonunda ekrana kaç basamaklı olduğunu yazdıracağız.
+* Bir sayının kaç basamaklı olduğunu öğrenmek için sayıyı 10'a böleriz. Bu mantıkla örnek veriyorum 36 sayısı'nın 2 basamaklı 200 sayısı'nın  3 basamaklı  olduğunu öğrenmiş oluruz. 
 
 
 EN
 * The task requested from us in Question 8 is to make a project that tells how many digits the entered positive number has.<br>
 * In the first solution, we will do it using the code block below. The user will enter a positive number. With the help of the for loop, we will calculate how many digits the number has and finally print how many digits it has on the screen.
+* To find out how many digits a number has, we divide the number by 10. Using this logic as an example, we can learn that the number 36 has 2 digits and the number 200 has 3 digits.
 
 
 ```
@@ -32,4 +34,47 @@ Console.WriteLine($"{number} place value of number {counter}");
 
 
 ![Screenshot_117](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/c8e05b68-122c-46dd-a55c-532488f884e1)
+
+
+
+
+# Question8 Solution2
+TR
+* Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
+* İkinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif bir tam sayı girecek. Basamak sayısını hesaplamak için for ile sonsuz bir döngü oluşturacağız ve son olarak girelen sayının kaç basamaklı olduğunu ekrana yazdıracağız. 
+* Bir sayının kaç basamaklı olduğunu öğrenmek için sayıyı 10'a böleriz. Bu mantıkla örnek veriyorum 36 sayısı'nın 2 basamaklı 200 sayısı'nın  3 basamaklı  olduğunu öğrenmiş oluruz. 
+
+
+
+EN
+* The task requested from us in Question 8 is to make a project that tells how many digits the entered positive number has.<br>
+* In the second solution, we will do it using the code block below. The user will enter a positive integer. To calculate the number of digits, we will create an infinite loop with for and finally print the number of digits of the entered number on the screen.
+* To find out how many digits a number has, we divide the number by 10. Using this logic as an example, we can learn that the number 36 has 2 digits and the number 200 has 3 digits.
+
+
+```
+
+Console.WriteLine("Please enter the number you want to know the number of digits.");
+int number = Convert.ToInt32(Console.ReadLine());
+
+int conclusion = 0;
+int _number = number;
+for (; ; )  //In this way, an infinite loop can be created. 
+{
+    number /= 10;
+    conclusion++;
+    if (number < 10)
+        break;
+}
+conclusion++;
+Console.WriteLine($"{_number} the number {conclusion} place value of number");
+
+```
+
+
+![Screenshot_118](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f427f7bf-d001-405d-95b4-ce7d71bc07d2)
+
+
+
+
 
