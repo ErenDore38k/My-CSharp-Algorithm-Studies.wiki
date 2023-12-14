@@ -154,3 +154,54 @@ Console.WriteLine($"{_number} the number {conclusion} place value of number");
 
 
 
+
+
+#### Question8 Solution5
+TR
+* Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
+* Beşinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif bir sayı girecek. Do while döngüsü yardımıyla işlemi gerçekleştirip en sonunda ekrana sayının kaç basamaklı olduğunu yazdırırız. Girilen sayının kaç  basamaklı olduğunu öğrenmek için sayıyı 10'a böleriz. 
+
+
+
+
+
+EN
+* The task requested from us in Question 8 is to make a project that tells how many digits the entered positive number has.<br>
+* In the fifth solution we will do it using the code block below. The user will enter a positive number. We perform the operation with the help of the do while loop and finally print how many digits the number has on the screen. To find out how many digits the entered number has, we divide the number by 10.
+
+```
+
+
+Console.WriteLine("Please enter the number you want to know the number of digits.");
+int number = Convert.ToInt32(Console.ReadLine());
+
+int _number = number;
+int conclusion = 0;
+
+do
+{
+    number /= 10;
+   conclusion++;
+        
+} while (number>=10);
+//conclusion++;
+Console.WriteLine($"{_number} the number {++conclusion} place value of number");
+
+```
+
+![Screenshot_121](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/b4c8aec6-5b55-4ea7-bd4b-50a75079289f)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
