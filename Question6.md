@@ -1,3 +1,4 @@
+# Solution1
 
 TR
 * Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
@@ -38,7 +39,7 @@ Console.WriteLine($"{number1}x{number2} = {asaresultofimpact}");
 
 
 
-# Question6 Solution2
+# Solution2
 TR
 * Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
 * İkinci çözümde ise aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı 2 pozitif sayı girecek. asaResultOfImpact adlı değişkene, number1 * number2 ifadesi ile çarpma işlemi sonucu atanır.
@@ -73,7 +74,7 @@ Console.WriteLine($"{number1} * {number2}  = {asaresultofimpact}");
 ![Screenshot_109](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/49271551-ebee-4264-9973-ce338ca78af3)
 
 
-## Question6 Solution3 
+# Solution3 
 TR
 * Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
 * Üçüncü çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı ilk olarak 2 tane pozitif sayı girecek.Sonra while döngüsü yardımıyla işlemi gerçekleştirip ekrana yazdıracağız.
@@ -114,7 +115,7 @@ Console.WriteLine($"{number1}x{number2} = {conclusion}");
 
 
 
-### Question6 Solution4
+# Solution4
 TR
 * Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
 * Dördüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde kullanıcı 2 tane pozitif sayı girecek. Sonra do while döngüsü yardımıyla işlemi yapıp sonucu ekrana yazdıracağız. 
@@ -155,7 +156,7 @@ Console.WriteLine($"{number1}x{number2} = {conclusion}");
 
 
 
-#### Question6 solution5 
+# solution5 
 TR
 * Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
 * Bu C# kod bloğu, kullanıcıdan iki sayı girmesini bekler, ardından girilen iki sayı arasındaki toplamı özyinelemeli (recursive) bir fonksiyon kullanarak hesaplar ve sonucu ekrana yazdırır.
