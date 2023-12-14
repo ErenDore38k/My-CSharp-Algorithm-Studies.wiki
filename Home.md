@@ -5,7 +5,6 @@
 * Projedeki örnekler basitten zora doğru ayarlanmıştır.
 * Projeye dair diğer ayrıntılar sağ kullanım menüsünden gerekli kategorileri ziyaret ederek görebilirsiniz.
 * Bu projeyi yaparak kendi  algoritma yeteneğimi geliştirdim. 
-* Projeye dair daha detaylı bilgileri için [Daha Fazla Bilgi İçin Wiki'ye Bakın](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/wiki)
 
 
 
