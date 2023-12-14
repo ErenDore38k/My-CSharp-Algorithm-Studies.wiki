@@ -1,3 +1,4 @@
+# Solution1
 
 TR
 * Soru 4 te bizden istenilen görev doğum tarihi girilen kişinin yaşını hesaplayan projeyi yapmak.<br>
@@ -23,7 +24,7 @@ Console.WriteLine($"age : {age}| {age + 1} Number of days remaining to your age 
 ![Screenshot_100](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/0e5c53d6-9636-4781-b5ef-e5b6f8541352)
 
 
-# Question4 Solution2 
+# Solution2 
 TR
 * Soru 4 te bizden istenilen görev doğum tarihi girilen kişinin yaşını hesaplayan projeyi yapmak.<br>
 * İkinci çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Bu C# kod bloğu, kullanıcıdan doğum tarihini alarak günümüze kadar olan yaşını hesaplar. Bu hesaplama, doğum tarihi ile bugünkü tarih arasındaki yılları kullanır.
@@ -52,7 +53,7 @@ Console.WriteLine(age);
 ![Screenshot_101](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/70212867-018d-4562-b572-53814fc3874e)
 
 
-## Question4 Solution3
+# Solution3
 TR
 * Soru 4 te bizden istenilen görev doğum tarihi girilen kişinin yaşını hesaplayan projeyi yapmak.<br>
 * Üçüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümden kullanıcıdan doğum tarihini girmesini isteriz.Sonra yaşını hesaplar ve ekrana yazdırırız.
