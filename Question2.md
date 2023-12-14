@@ -1,4 +1,4 @@
-
+# Solution1
 TR
 * İkinci soruda bizden istenilen görev kullanıcının girdiği iki sayının karelerinin toplamını bulmak.<br>
 * Birinci çözüm olarak aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözüm kullanıcı önce birinci sonra ikinci sayıyı girecek sonra girilen sayıların kareleri toplamı ekrana yazdıracağız.<br>
@@ -27,7 +27,7 @@ number2 = number2 * number2;
 ![Screenshot_94](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/7968946a-d58f-4e24-b33b-caa4789ee02b)
 
 
-# Question2 Solution2
+# Solution2
 
 TR
 * İkinci soruda bizden istenilen görev kullanıcının girdiği iki sayının karelerinin toplamını bulmak.<br>
@@ -54,7 +54,7 @@ Console.WriteLine(conclusion);
 ![Screenshot_95](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/a8246468-ce0f-4f81-8eee-73ce786365b6)
 
 
-## Question2 Solution3
+# Solution3
 TR
 * İkinci soruda bizden istenilen görev kullanıcının girdiği iki sayının karelerinin toplamını bulmak.<br>
 * Üçüncü çözüm olarak aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı bu çözümde iki sayı girecek ve sayıların karelerini toplayıp ekrana yazdıracağız. Bu çözümde double türünü kullanarak ondalıklı sayılarında karesini öğrenebileceğiz.
@@ -78,7 +78,7 @@ Console.WriteLine(conclusion);
 
 
 
-### Question2 Solution4
+# Solution4
 TR
 * İkinci soruda bizden istenilen görev kullanıcının girdiği iki sayının karelerinin toplamını bulmak.<br>
 * Dördüncü çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı iki sayı girer. Önce birinci sonra ikinci sayının kareleri bulunur. En sonunda math.pow ile kareleri toplamını buluruz ve ekrana yazdırırız.
