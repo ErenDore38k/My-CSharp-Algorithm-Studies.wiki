@@ -1,3 +1,4 @@
+# Solution1
 
 TR
 * Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
@@ -31,7 +32,7 @@ Console.ReadLine();
 
 
 
-# Question5 Solution2
+# Solution2
 TR
 * Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
 * İkinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız.  Bu çözümde kullanıcıdan bir sayı girmesini isteyeceğiz. Girilen sayıyı while döngüsü ile birlikte kullanarak sonucu ekrana yazdıracağız.
@@ -63,7 +64,7 @@ Console.WriteLine("factorial = " + factorial);
 ![Screenshot_104](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/769e700b-494c-453f-9ab9-bc886c5d6827)
 
 
-## Question5 Solution3 
+# Solution3 
 TR
 * Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
 * Üçüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde kullanıcıdan bir sayı girmesini isteyeceğiz. Sonra do while döngüsü yardımıyla sonucu ekrana yazdıracağız. 
@@ -98,7 +99,7 @@ Console.WriteLine("factorial = " + factorial);
 
 
 
-### Question5 Solution4 
+# Solution4 
 TR
 * Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
 * Dördüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde kullanıcı bir sayı girecek ve biz faktöriyel hesaplama kuralında olduğu gibi ekrana sayının değeri neyse o kadar çarptırp sonucu öyle yazdıracağız. Örnek 3! = 3.2.1 = 6 şeklinde olacak. 
@@ -131,7 +132,7 @@ Console.WriteLine(_conclusion);
 ![Screenshot_106](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/1b6ff2f4-2725-41d5-8a5e-7add2b693c16)
 
 
-#### Question5 Solution5 
+# Solution5 
 TR
 * Soru 5'te bizden istenen görev girilen sayının faktöriyelini hesaplayan bir proje yapmak.<br>
 * Beşinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu kod, kullanıcının girdiği sayının faktöriyelini özyinelemeli bir fonksiyon kullanarak hesaplar ve sonucu ekrana yazdırır.
