@@ -12,7 +12,6 @@ EN
 
 
 ```
-User
 
 Console.WriteLine("Please enter the number you want to know the number of digits.");
  Double number = Double.Parse(Console.ReadLine());
