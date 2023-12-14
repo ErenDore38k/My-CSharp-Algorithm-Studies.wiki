@@ -231,6 +231,29 @@ static int NumberOfDigits(int number)
 
 
 
+###### Question8 Solution7 
+TR
+* Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
+* Yedinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız.Bu C# kod bloğu, kullanıcıdan bir tamsayı girmesini bekler, ardından girilen sayının kaç basamaklı olduğunu ToString().Length ifadesini kullanarak hesaplar ve sonucu ekrana yazdırır. 
+
+
+
+EN 
+* The task requested from us in Question 8 is to make a project that tells how many digits the entered positive number has.<br>
+* In the seventh solution, we will use the following code block. This C# code block expects the user to enter an integer, then calculates how many digits the entered number is using the ToString().Length expression and prints the result to the screen.
+
+
+```
+
+Console.WriteLine("Please enter the number you want to know the number of digits.");
+int number = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine($"{number} place value of number{number.ToString().Length}");
+
+```
+
+
+![Screenshot_123](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/3703602c-62d4-409e-a7ec-a41566fc6f2c)
 
 
 
