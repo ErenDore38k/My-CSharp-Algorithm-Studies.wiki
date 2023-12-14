@@ -1,3 +1,4 @@
+# Solution1
 
 TR
 * Soru 7 de bizden istenilen görev pozitif sayılarda bölme işlemini çıkarma kullanarak yapan projeyi yazmak.<br>
@@ -48,7 +49,7 @@ Console.WriteLine($"{_number1}/{number2} = {conclusion} | remainder = {remainder
 
 
 
-# Question7 Solution2 
+# Solution2 
 TR
 * Soru 7 de bizden istenilen görev pozitif sayılarda bölme işlemini çıkarma kullanarak yapan projeyi yazmak.<br>
 * İkinci çözümünde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde kullanıcı iki pozitif sayı girecek sonra while döngüsü ile birlikte sonucu ekrana yazdıracağız. Bölme işleminde var olan kalanıda yazdıracağız ekrana. 
@@ -91,7 +92,7 @@ Console.WriteLine($"{_number1} / {number2} = {counclusion} | remainder = {remain
 
 
 
-## Question7 Solution3
+# Solution3
 TR
 * Soru 7 de bizden istenilen görev pozitif sayılarda bölme işlemini çıkarma kullanarak yapan projeyi yazmak.<br>
 * Üçüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı iki tane pozitif sayı girecek. Sonra do while döngüsü ile birlikte sonucu ekrana yazdıracak. Bölme işleminde var olan kalanıda yazdıracağız ekrana .
