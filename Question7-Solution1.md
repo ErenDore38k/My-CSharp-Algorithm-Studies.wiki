@@ -60,7 +60,7 @@ EN
 * In the second solution, we will do it using the code block below. In this solution, the user will enter two positive numbers and then we will print the result to the screen with the while loop. We will print the remainder of the division to the screen.
 
 ```
-nsole.WriteLine("Please enter the divisor number.");
+Console.WriteLine("Please enter the divisor number.");
 int number1 = Convert.ToInt32(Console.ReadLine());
 
 Console.WriteLine("Please enter the partition value.");
