@@ -1,4 +1,4 @@
-
+# Solution1
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * Birinci çözüm olarak aşağıdaki kod bloğunu kullanarak yapacağız. Bu projede amaç 1 den 10 a kadar olan sayıların küplerinin toplamını bulmak. Bu çözümde for döngüsünü kullanarak sayıların küpleri toplamını bulup ekrana yazdıracağız.
@@ -21,7 +21,7 @@ Console.WriteLine(totalresult);
 
 ![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/135f723a-39e0-432b-8234-f9feec3284b0)
 
-# Question3 Solution2
+# Solution2
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * İkinci çözüm olarak aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde while döngüsünü kullanarak küpleri toplamını bulacağız ve en sonunda da ekrana yazdıracağız.
@@ -46,7 +46,7 @@ Console.WriteLine(totalresult);
 
 
 
-## Question3 Solution3
+# Solution3
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * Üçüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözüm de ise do while döngüüsnü kullanarak sayıların küpleri toplamını bulup ekrana yazdıracağız.
@@ -76,7 +76,7 @@ Console.WriteLine(totalresult);
 
 
 
-### Question3 Solution4
+# Solution4
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * Dördüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde Ternary Operatorünü kullanarak yapacağız. While döngüsünüde kullanarak. 
@@ -99,7 +99,7 @@ while (i <= 10)
 ![Screenshot_99](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/e2e82bbb-c6b9-4814-a620-922c6bcb3f40)
 
 
-#### Question3 Solution5
+# Solution5
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * Beşinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözümde küp alma işlemini sayıyı kendisiyle 3 kez çarparak elde edeceğiz ve ekrana çıktı olarak vereceğiz.
@@ -127,7 +127,7 @@ Console.WriteLine(total);
 
 
 
-##### Question3 Solution6
+# Solution6
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * Altıncı çözümde aşağıdaki kod bloğunu kullanarak yapacağız.Bu kod, 1'den 10'a kadar olan sayıları toplar, toplamın karesini alır ve sonucu ekrana yazdırır. Bu tip bir hesaplama genellikle matematikteki Gauss'un toplam formülü ile ilgili bir örneği temsil eder. ((n * (n + 1)) / 2)^2 formülü, 1'den n'e kadar olan sayıların toplamının karesini ifade eder.
@@ -144,7 +144,7 @@ Console.Write(Math.Pow(((10 * (10 + 1)) / 2), 2));
 ![Screenshot_98](https://github.com/ErenDore38k/My-CSharp-Algorithm-Studies/assets/148984870/f127510c-7e6f-4c5a-9ff9-ed7fcffc710e)
 
 
-###### Question3 Solution7
+# Solution7
 TR
 * Soru 3 te bizden istenilen görev 1'den 10'a kadar olan sayıların küplerinin toplamını bulan projeyi yapmak.<br>
 * Yedinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Bu C# kod bloğu, 1'den 10'a kadar olan sayıların küplerini toplar ve her adımda bir dize oluşturarak işlemleri takip eder ve en sonunda toplamı ekrana yazdırırız.
