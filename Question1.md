@@ -1,5 +1,5 @@
 
-
+# Solution1
 TR
 * 1.Soruda bizden istenilen görev iki sayının toplamını veren projeyi yapmak.<br>
 * Birinci çözüm olarak aşağıdaki kod bloğunu kullanarak yapacağız. Bu çözüm iki int değişken ile sayıları atayıp sonra toplama yaptırmak olacak.
