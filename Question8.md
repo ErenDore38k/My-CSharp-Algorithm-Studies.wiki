@@ -1,3 +1,4 @@
+# Solution1
 
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
@@ -37,7 +38,7 @@ Console.WriteLine($"{number} place value of number {counter}");
 
 
 
-# Question8 Solution2
+# Solution2
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * İkinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif bir tam sayı girecek. Basamak sayısını hesaplamak için for ile sonsuz bir döngü oluşturacağız ve son olarak girelen sayının kaç basamaklı olduğunu ekrana yazdıracağız. 
@@ -77,7 +78,7 @@ Console.WriteLine($"{_number} the number {conclusion} place value of number");
 
 
 
-## Question8 Solution3
+# Solution3
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * Üçüncü  çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif bir sayı girişi yapacak. Sonsuz bir while döngüsü yardımıyla girilen sayının kaç basamaklı olduğunu öğreneceğiz ve sonunda sayının kaç basamaklı olduğunu ekrana yazdıracağız. Girilen sayının kaç basamaklı olduğunu öğrenmek için de sayıyı 10'a böleceğiz. 
@@ -115,7 +116,7 @@ Console.WriteLine($"{_number} the number {conclusion} place value of number");
 
 
 
-### Question8 Solution4 
+# Solution4 
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * Dördüncü çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif bir sayı girecek. While döngüsü kullanacağız ama döngü 10'dan büyük veya eşit olduğunda çalışacak. Sonunda da girilen sayının kaç basamaklı olduğunu ekrana yazdıracağız. 
@@ -155,7 +156,7 @@ Console.WriteLine($"{_number} the number {conclusion} place value of number");
 
 
 
-#### Question8 Solution5
+# Solution5
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * Beşinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız. Kullanıcı pozitif bir sayı girecek. Do while döngüsü yardımıyla işlemi gerçekleştirip en sonunda ekrana sayının kaç basamaklı olduğunu yazdırırız. Girilen sayının kaç  basamaklı olduğunu öğrenmek için sayıyı 10'a böleriz. 
@@ -192,7 +193,7 @@ Console.WriteLine($"{_number} the number {++conclusion} place value of number");
 
 
 
-##### Question8 Solution6 
+# Solution6 
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * Altıncı çözümünde aşağıdaki kod bloğu kullanarak yapacağız. Kullanıcı pozitif bir sayı girecek  ardından girilen sayının kaç basamaklı olduğunu bir fonksiyon aracılığıyla hesaplar ve sonucu ekrana yazdırır.
@@ -230,7 +231,7 @@ static int NumberOfDigits(int number)
 
 
 
-###### Question8 Solution7 
+# Solution7 
 TR
 * Soru 8 de bizden istenilen görev girilen pozitif sayının kaç basamaklı olduğunu söyleyen projeyi yapmak.<br>
 * Yedinci çözümde aşağıdaki kod bloğunu kullanarak yapacağız.Bu C# kod bloğu, kullanıcıdan bir tamsayı girmesini bekler, ardından girilen sayının kaç basamaklı olduğunu ToString().Length ifadesini kullanarak hesaplar ve sonucu ekrana yazdırır. 
