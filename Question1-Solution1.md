@@ -9,7 +9,7 @@ EN
 * The task requested from us in question 1 is to make a project that gives the sum of two numbers.<br>
 * As the first solution, we will do it using the code block below. This solution will be to assign numbers with two int variables and then add them.
 ```
- int number1 = 200;
+int number1 = 200;
 int number2 = 58;
 Console.WriteLine(number1 + number2); 
 ```
