@@ -156,7 +156,7 @@ Console.WriteLine($"{number1}x{number2} = {conclusion}");
 
 
 
-# solution5 
+# Solution5 
 TR
 * Soru 6 da bizden istenilen görev pozitif sayılarda çarpma işlemini toplama kullanarak bulan projeyi yapmak.<br>
 * Bu C# kod bloğu, kullanıcıdan iki sayı girmesini bekler, ardından girilen iki sayı arasındaki toplamı özyinelemeli (recursive) bir fonksiyon kullanarak hesaplar ve sonucu ekrana yazdırır.
